@@ -1,0 +1,32 @@
+{
+ "repo": "4300-statfin-stat-fi-apis-for-agents-by-agentpopulation",
+ "title": "statfin.stat.fi API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 4332,
+ "unique_urls": 4332,
+ "services": 1,
+ "formats": {
+  "json": 4332
+ },
+ "categories": {
+  "Government & Open Data": 4332
+ },
+ "tested_range": {
+  "min": "2026-12-25",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `statfin.stat.fi` (https://statfin.stat.fi); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/statfin_stat_fi_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 4332
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
